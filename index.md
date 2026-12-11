@@ -33,7 +33,7 @@ Developer: John Fitzpatrick
 
 Have a question, encountered a bug, or need help with Pivot IQ? Please use the contact form below.
 
-<form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+<form action="https://formspree.io/f/xvkrkgoe" method="POST">
   <label for="name">Your name:</label><br>
   <input type="text" id="name" name="name" required><br><br>
 
