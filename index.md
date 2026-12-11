@@ -27,6 +27,7 @@ Open Pivot IQ and select Restore Purchases from the home screen. Ensure you are 
 
 Please use the contact form below. Include your device model, operating system version and a brief description of the issue.
 
+
 ## Contact Support
 
 Developer: John Fitzpatrick
@@ -46,14 +47,14 @@ Have a question, encountered a bug, or need help with Pivot IQ? Please use the c
   <button type="submit">Send Message</button>
 </form>
 
-Information submitted through this form is processed by Formspree and used to respond to your support enquiry. Please do not include passwords, payment information or other sensitive personal information.
+Information submitted through this form is processed by Formspree and used to respond to your support enquiry.
+
+Please do not include passwords, payment information or other sensitive personal information.
 
 ## Privacy Policy
 
 [View the Pivot IQ Privacy Policy](privacy.html)
 
 ---
-
-© 2026 John Fitzpatrick. All rights reserved.
 
 © 2026 John Fitzpatrick. All rights reserved.
